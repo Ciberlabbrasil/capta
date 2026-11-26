@@ -1,0 +1,6 @@
+yt-dlp[default,curl-cffi]
+imageio-ffmpeg
+deno
+faster-whisper
+# a versao 19 do av quebra a transcricao (metadata_errors)
+av<19

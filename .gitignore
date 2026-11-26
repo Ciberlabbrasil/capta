@@ -1,0 +1,13 @@
+# NUNCA enviar: dados de login
+*cookies*.txt
+*.sqlite
+.env
+
+# gerados no seu PC
+.venv/
+downloads/
+modelos/
+bin/
+__pycache__/
+*.pyc
+*.zip

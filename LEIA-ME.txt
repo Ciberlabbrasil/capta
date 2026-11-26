@@ -1,0 +1,44 @@
+CAPTA - vídeo, áudio e transcrição (uso educativo)
+
+SITES
+YouTube, Instagram, TikTok, Facebook, X (Twitter) e muitos outros suportados pelo yt-dlp.
+Nem todo site ou tipo de publicação funciona. Conteúdo com DRM não é baixado.
+
+COMO USAR (Windows)
+1. Instale o Python 3.13 de 64 bits (python.org). O Python 3.15 ainda não é compatível.
+2. Extraia o ZIP em uma pasta.
+3. Clique duas vezes em "Executar Capta.bat". Na primeira vez ele instala tudo (precisa de internet).
+4. O Capta abre em janela própria. Cole o link, escolha o formato e clique no botão.
+5. Os arquivos ficam na pasta "downloads".
+Para encerrar, feche a janela do app e a janela "Capta" minimizada na barra de tarefas.
+
+Linux/Mac: pip install -r requirements.txt  e depois  python3 app.py
+
+TRANSCRIÇÃO
+- Escolha "Transcrição", cole o link e clique em Transcrever.
+- Gera um .txt (texto) e um .srt (com tempos) na pasta downloads.
+- Roda no seu PC. O primeiro uso de cada precisão baixa um modelo (de centenas de MB
+  a mais de 1 GB) para a pasta "modelos". Depois ele é reaproveitado.
+- Sem placa de vídeo dedicada pode demorar, principalmente em vídeos longos.
+- Para conteúdo técnico, preencha o campo de termos e revise o resultado.
+
+PAROU DE FUNCIONAR?
+As redes sociais mudam com frequência. Rode atualizar.bat e abra o app de novo.
+
+SITE PEDINDO LOGIN (automático)
+1. Instale o Firefox e entre na sua conta no site (uma vez).
+2. No Capta, marque "Usar meu login do Firefox se o site pedir".
+Quando um link pedir login, o Capta lê o login direto do Firefox e tenta de novo.
+Nenhum arquivo de cookies é criado. Chrome e Edge no Windows bloqueiam essa leitura.
+- Use apenas a sua conta. Baixar de forma automatizada pode causar bloqueio dela.
+
+Opcional (manual): um cookies.txt no formato Netscape nesta pasta também é usado.
+Ele dá acesso às suas contas: nunca compartilhe.
+
+SEGURANÇA
+O app só aceita conexões do próprio computador (127.0.0.1) e recusa links da rede local.
+
+AVISO
+Os termos das redes sociais costumam restringir downloads, mesmo para estudo.
+Prefira conteúdo seu, com licença livre (Creative Commons) ou com autorização do autor,
+e não republique o material.
